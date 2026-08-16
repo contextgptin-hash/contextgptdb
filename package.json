@@ -1,0 +1,13 @@
+{
+  "name": "hello-world-express",
+  "version": "1.0.0",
+  "description": "A minimal Express.js starter with a JSON-file backed Notes API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "lowdb": "^1.0.0"
+  }
+}
